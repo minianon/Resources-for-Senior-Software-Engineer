@@ -1,5 +1,6 @@
-# Top Resources to be a Senior Software Engineer
-This repo has all resources you need to be a senior software engineer and can be your guide to get into and grow in tech
+# Software Engineering Growth Resources
+
+A curated reference for developers growing toward senior engineering roles: interview preparation, system design, career development, books, newsletters and technical creators. These links are third-party resources; credit belongs to their respective authors.
 
 ## Table of Contents
 * [Interview Preparation](#interview-preparation)
@@ -7,7 +8,6 @@ This repo has all resources you need to be a senior software engineer and can be
 * [Books](#books)
 * [Youtube](#youtube)
 * [LinkedIN](#linkedin)
-* [Tools](#tools)
 
 ## Interview Preparation
 ### Leetcode (DSA)
@@ -18,7 +18,7 @@ This repo has all resources you need to be a senior software engineer and can be
 * [Neetcode 150 Playlist - Python](https://www.youtube.com/watch?v=3OamzN90kPg&list=PLPe9IkX86X3y5m_MvtNu2ughxsvkqUNKr&ab_channel=NeetCode)
 
 ### High Level Design
-* [Grokking the System Design - PAID](https://www.designgurus.io/course/grokking-the-system-design-interview?aff=mopp8k)
+* [Grokking the System Design - PAID](https://www.designgurus.io/course/grokking-the-system-design-interview)
 * [System Design Primer Github Repo](https://github.com/donnemartin/system-design-primer)
 * [Awesome System Design Resources Github Repo](https://github.com/ashishps1/awesome-system-design-resources?tab=readme-ov-file)
 * [System Design 101 Alex Xu](https://github.com/ByteByteGoHq/system-design-101)
@@ -61,13 +61,13 @@ This repo has all resources you need to be a senior software engineer and can be
 - [The Complete Software Developer's Career Guide](https://www.amazon.com/Complete-Software-Developers-Career-Guide-ebook/dp/B073X6GNJ1)
 - [StaffEng.com – Stories of reaching Staff-plus engineering roles](https://staffeng.com/)
 
-## Youtube
+## YouTube
 - [A Life Engineered](https://www.youtube.com/@ALifeEngineered)
 - [Arpit Bhayan's Asli Engineering](https://www.youtube.com/@AsliEngineering)
 - [Rahul Pandey](https://www.youtube.com/@RahulPandeyrkp)
 
-## LinkedIN
-- [Tushar Bhardwaj](https://www.linkedin.com/in/bhardwajtushar2004/)
+## LinkedIn
+- [Tushar Bhardwaj](https://www.linkedin.com/in/minianon)
 - [Hemant Pandey](https://www.linkedin.com/in/hemant-pandey/)
 - [Gregor Ojstersek](https://www.linkedin.com/in/gregorojstersek/)
 - [Ryan Peterman](https://www.linkedin.com/in/ryanlpeterman/)
@@ -75,4 +75,9 @@ This repo has all resources you need to be a senior software engineer and can be
 - [Alex Xu](https://www.linkedin.com/in/alexxubyte/)
 - [Neo Kim](https://www.linkedin.com/in/nk-systemdesign-one/)
 - [Mayank Ahuja](https://www.linkedin.com/in/curiouslearner/)
+
+
+## How to use this collection
+
+Choose one area at a time, read actively, and apply what you learn in real projects. Resource recommendations are not guarantees of promotions or interview outcomes.
 
