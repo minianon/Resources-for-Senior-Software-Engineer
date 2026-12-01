@@ -81,3 +81,10 @@ A curated reference for developers growing toward senior engineering roles: inte
 
 Choose one area at a time, read actively, and apply what you learn in real projects. Resource recommendations are not guarantees of promotions or interview outcomes.
 
+## About the curator
+
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I maintain this collection as a free reference; the linked resources belong to their respective authors.
+
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
+
+[My learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [Support my maintenance work on GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
